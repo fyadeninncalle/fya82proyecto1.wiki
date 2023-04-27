@@ -1,1 +1,3 @@
 Planificar el diseño y construcción de la solución.
+
+Primero: tenga una hoja de papel rectangular, segundo: luego dobla a la mitad el papel rectangular y luego abrelo , tercero: despues unos pequeños triangulos a los costados diriendote de la linea del papel rectangular, cuarto: luego, para el terminal doble el papel a la mitad (sin quitar los bordes del triangulo, luego dobla en el mismo lugar donde te quedaste y listo).
