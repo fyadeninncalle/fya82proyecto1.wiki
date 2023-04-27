@@ -1,0 +1,1 @@
+*Nuestras dificultades son conseguir los materiales. *reunir a los compañeros para completar el trabajo
