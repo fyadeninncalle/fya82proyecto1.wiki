@@ -1,4 +1,10 @@
-Deninn Gioel Calle Restrepo 8°-2
+Participantes:
+
+Johan Santiago Benitez Villa
+Deninn Gioel Calle Restrepo 
+Juan Pablo Gonazales Feria
+
+Gado: 8°-2
 
               
   
