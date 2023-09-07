@@ -1,8 +1,11 @@
 Participantes:
 
 Johan Santiago Benitez Villa
+
 Deninn Gioel Calle Restrepo 
+
 Juan Pablo Gonazales Feria
+
 Joskeiber Eduardo Leon Arcila
 
 Gado: 8°-2
